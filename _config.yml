@@ -1,0 +1,7 @@
+title: ensisman
+description: ensisman'ın hikayeleri
+lang: tr
+permalink: /hikaye/:title/
+defaults:
+  - scope: {path: "", type: posts}
+    values: {layout: hikaye}

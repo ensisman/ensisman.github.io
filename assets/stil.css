@@ -1,0 +1,12 @@
+:root{color-scheme:light;--bg:#fafaf8;--fg:#1d1d1b;--soluk:#6f6d66;--vurgu:#b0452a}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#141413;--fg:#e8e6df;--soluk:#9a978d;--vurgu:#e5825f}}
+body{margin:0 auto;max-width:38rem;padding:2rem 1.25rem 5rem;background:var(--bg);color:var(--fg);font:1.1rem/1.75 Literata,Georgia,serif}
+header{margin-bottom:3.5rem}
+header a{font-weight:600;font-size:1.3rem;text-decoration:none;color:var(--fg)}
+h1{font-size:2rem;line-height:1.25}
+a{color:var(--vurgu)}
+img{max-width:100%}
+.liste{list-style:none;padding:0}
+.liste li{margin-bottom:2.25rem}
+.liste a{font-size:1.35rem;text-decoration:none}
+.liste p{margin:.25rem 0;color:var(--soluk);font-size:.95rem}

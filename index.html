@@ -1,0 +1,9 @@
+---
+layout: default
+---
+<ul class="liste">
+{% for post in site.posts %}
+<li><a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+<p>{{ post.content | strip_html | truncatewords: 22 }}</p></li>
+{% endfor %}
+</ul>

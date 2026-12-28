@@ -1,0 +1,22 @@
+---
+title: "abidin fast – food"
+date: 2026-12-23
+---
+
+Yıl sanıyorum 2010-2011 olması lazım. küçücük çocuğum daha, sokakta kendi başıma oynayamayacak kadar küçük 6-7 yaşlarında bi’ velet. Annem gençti o zamanlar, sık sık çarşıya pazara giderdi. Komşularla günlere girerdi, mukabele okurdu sürekli. Müslüman bir ailede doğdum büyüdüm ama çok ibadet bağımlısı değildik. Evde bir tek annem Kur’an okumayı bilirdi. Benden büyük 2 abim de arabın diliyle pek ilgilenmemişler, çünkü ne okuduklarını anlamayınca okumak istemiyorsun.
+
+Ben daha çok küçükken annem heves etmiş Kur’an okumayı öğrenmem için. Evimizin karşısında bir cami vardı oraya gönderirdi beni her yaz. Normal zamanda okula gitmediğim için yıl içinde 3-4 kez mukabele olurdu en az, ben de annem eteğine yapışıp giderdim. Çok korkardım annemden ayrılmaktan. Evde uyuduğunu gördüğümde kapı aralığından nefes alışlarını izlerdim. Kafamı çevirince nefesi kesilir diye o kadar korkardım ki, mutfaktan kaptığım sandalyeyle kapının yanına kamp kurmalarım çok olmuştur.
+
+Velhasıl annemin isteğiyle dini eğitimler almaya başladım ama çok zor bir dildi Arapça ve arkadaşlarımla o yıllarda meşhur olan Amerikan güreşi oynamak daha zevkli geliyordu. Yazın sonuna geldiğimizde artık çat pat Arapça okuyabiliyordum. Daha kendi dilimi bile anlamakta zorluk çekerken arabın dilini anlamamı beklemezsiniz herhalde. Cami’deki oyun zamanları bitmiş ve arkadaşlarımdan büyük olanlar okula gitmeye başlamıştı.
+
+Bir sabah annemle kahvaltı yaptıktan sonra, annem tuttu elimden dışarı çıktık. Beni beyaz beyaz çakıl taşlarının olduğu sağın solun boş olduğu bir sokaktan karşıdaki küçücük görünen bir binaya getirdi. Anaokuluymuş sonradan öğrendim. 2 katlı, ortasında bir parkın olduğu kapalı bir bina. Girişte ayakkabılarımızı çıkarıp soldaki merdivenden sınıflarımıza çıkardık. 2 tane çok yakın arkadaşım vardı orada, birine Tapinç, birine Keskin derdim. Biz 3 arkadaş daha anaokulunda, öğle yemeğinden sonra merdivenin altına saklanıp öğretmenlerin bizi aramasını dinlerdik ve çok eğlenirdik.
+
+O anaokulu dönemi bana daha sonra hayatımda çok önemli yerleri olan arkadaşlar da kazandırdı tabi ama önemli olan nokta benim arkadaş kavramıyla gerçekten ilk orada tanışmış olmamdı. En basiti elindeki boya kırılınca yanındaki arkadaşının boyasını kullanıp kırmadan geri vermenin ne kadar önemli bir şey olduğunu bugünden bakınca anlayabiliyorsun. Anaokuluna bir dönem annemle gittik geldik. Sonra beni servise yazdırdılar. Belki 2-3 km yol geliyordum servisle her akşam ama dedim ya o arkadaşlarımla yan yana bağıra çağıra geçen 10 dakika başka hiçbir yerde yoktu. Çünkü herhangi bir kaygı bir dert yoktu. Ertesi gün yapmak zorunda olduğumuz bir ödev veya gireceğimiz bir sınav yoktu. Anaokulu dönemi de sona ermeye yaklaşırken artık öğretmenlerimiz, arkadaşlarımız ve annelerimizle piknikler yapmaya başlamıştık. Ve o pikniklerin vazgeçilmezi olan anne yemeklerinin de tadını çıkarırdık. O yaşıma kadar dışarıdan hiç hazır yemek yememiştim. Tadını bildiğim tek kültür anne yemekleriydi. En güzelinin o olduğunu daha sonra anladım.
+
+Bir hafta sonu annemle yine çarşıdan dönerken çok acıktığım için ağlamaya başladım. Aslında çok uslu bir çocuktum markete falan girince annem babam al demezse bir şeye elimi sürmezdim ama demek ki çok acıkmıştım hem de ilk defa dışarda yemek yemenin ne demek olduğunu merak ediyordum.
+
+Anaokulundayken Tapinç’le Keskin sürekli Abidin diye bir yer olduğunu ve çok lezzetli döner yaptığını söylüyorlardı. Ben de haliyle merak etmekle meşguldüm. Bu sefer elime böyle bir şans gelmişken değerlendirdim. Abidin’i gördüğüm an elimle işaret edip dünyadaki bütün çocukların istediğini yaptırmak için kullandığı mimik olan yalvarma mimiğiyle istediğimi aldım. Ama annem hiç girmek istemiyor ve beni evde yapacağı yemeklere ikna etmeye çalışıyordu.
+
+Sonradan öğrendim ki annemin parası anca yetiyormuş dönere. Benim böyle bir kalleşlik yapacağımı tahmin etmemiş kadın demek ki yanına almamış. Yıllar sonra bile aklıma geldikçe kendime hep kızdım, ne derdin vardı da o kadar ağladın, eve kadar dayanamadın mı diye.
+
+Ama O gün yediğim döner hayatımdaki en iyi döner, o gün enflasyon en düşük seviyede, o gün karnım doyduğu için annem mutlu, o gün annem yaşadığı için en mutlu insan ben. O günden sonra bir daha Abidin’e gitmedim. Her zaman en iyi döner olarak aklımda kaldı ama tekrar gidip yiyemezdim. Çünkü biliyorum ki en güzel döner o değil, enflasyon ve düşük kelimeleri zıt anlamlı ve annem artık mukabeleye gitmiyor…
